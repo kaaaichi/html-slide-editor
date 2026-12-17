@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>未来の働き方</title>
+  <style>
+    * { box-sizing: border-box; }
+    html, body { margin: 0; min-height: 100%; font-family: Arial, "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif; color: #263238; }
+    body { background: #e9edf1; }
+    [data-slide-deck] { display: flex; flex-direction: column; align-items: center; gap: 32px; padding: 32px; }
+    [data-slide] { position: relative; width: 1280px; height: 720px; flex: none; overflow: hidden; background: #fcf8f0; box-shadow: 0 7px 25px #22334422; }
+    .accent { width: 182px; height: 6px; background: #e4a64f; }
+    .slide-one .accent { position: absolute; left: 92px; top: 89px; }
+    .eyebrow { position: absolute; left: 92px; top: 151px; font-size: 18px; letter-spacing: 5px; color: #7b8792; }
+    .title { position: absolute; left: 92px; top: 238px; width: 1050px; margin: 0; font-size: 66px; line-height: 1.23; letter-spacing: -.03em; white-space: pre-wrap; }
+    .short-accent { position: absolute; left: 92px; top: 390px; width: 88px; height: 6px; background: #e4a64f; }
+    .subtitle { position: absolute; left: 92px; top: 429px; width: 1010px; margin: 0; font-size: 27px; white-space: pre-wrap; }
+    .footer { position: absolute; left: 92px; bottom: 89px; margin: 0; color: #87939f; font-size: 17px; white-space: pre-wrap; }
+    .page { position: absolute; right: 92px; bottom: 89px; color: #87939f; font-size: 17px; }
+    .content-slide { background: #fafbfc; }
+    .content-slide .section-label { position: absolute; left: 92px; top: 85px; font-size: 19px; letter-spacing: 3px; color: #b77f38; }
+    .content-slide h2 { position: absolute; left: 92px; top: 150px; width: 1050px; margin: 0; font-size: 53px; white-space: pre-wrap; }
+    .content-slide .rule { position: absolute; left: 92px; top: 247px; width: 80px; height: 6px; background: #e4a64f; }
+    .content-slide .body { position: absolute; left: 92px; top: 306px; width: 1030px; margin: 0; font-size: 31px; line-height: 1.7; white-space: pre-wrap; }
+  </style>
+</head>
+<body>
+  <main data-slide-deck>
+    <section data-slide="cover" class="slide-one">
+      <div class="accent"></div>
+      <div class="eyebrow" data-editable="cover-eyebrow">NEXT GENERATION WORK</div>
+      <div data-editable-layer>
+        <h1 class="title" data-editable="cover-title" data-layout-x="92" data-layout-y="238" data-layout-width="1050" data-layout-height="96">未来の働き方を、ここから。</h1>
+      </div>
+      <div class="short-accent"></div>
+      <p class="subtitle" data-editable="cover-subtitle">チームの創造性を解き放つ新しい提案</p>
+      <p class="footer" data-editable="cover-footer">2026.10　｜　事業提案</p>
+      <span class="page" data-editable="cover-page">01</span>
+    </section>
+    <section data-slide="challenge" class="content-slide">
+      <div class="section-label" data-editable="challenge-label">01 / 課題</div>
+      <h2 data-editable="challenge-title">現状と機会</h2>
+      <div class="rule"></div>
+      <p class="body" data-editable="challenge-body">情報は増え続けている。
+それでも、良いアイデアが形になる時間は足りない。</p>
+      <span class="page" data-editable="challenge-page">02</span>
+    </section>
+    <section data-slide="proposal" data-slide-background="#fafbfc" class="content-slide">
+      <div class="section-label" data-editable="proposal-label">02 / 提案</div>
+      <h2 data-editable="proposal-title">新しい体験</h2>
+      <div class="rule"></div>
+      <p class="body" data-editable="proposal-body">誰もが伝えたいことに集中できる。
+スライド作成と編集を、もっと自由に。</p>
+      <span class="page" data-editable="proposal-page">03</span>
+      <div data-editable-layer>
+        <div data-element-id="proposal-ellipse" data-shape="ellipse" data-shape-fill="#d2e3fc" data-shape-stroke="#245fd2" data-shape-stroke-width="2" data-layout-x="1120" data-layout-y="90" data-layout-width="80" data-layout-height="80"></div>
+        <div data-element-id="proposal-line" data-shape="line" data-shape-fill="#d2e3fc" data-shape-stroke="#245fd2" data-shape-stroke-width="4" data-layout-x="92" data-layout-y="255" data-layout-width="80" data-layout-height="8"></div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

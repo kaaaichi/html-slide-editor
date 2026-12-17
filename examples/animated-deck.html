@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <title>アニメーション資料</title>
+  <style>
+    body { margin: 0; font-family: sans-serif; }
+    [data-slide] { width: 1280px; height: 720px; box-sizing: border-box; padding: 80px; background: #e8f4ff; }
+    h1 { font-size: 64px; }
+    .rise { animation: rise 700ms ease-out both; }
+    @keyframes rise { from { opacity: 0; transform: translateY(40px); } to { opacity: 1; transform: translateY(0); } }
+  </style>
+</head>
+<body>
+  <main data-slide-deck>
+    <section data-slide="intro"><h1 class="rise" data-editable="intro-title">動くスライド</h1><p data-editable="intro-count">表示回数: 0</p></section>
+    <section data-slide="end"><h1 class="rise" data-editable="end-title">ありがとうございました</h1></section>
+  </main>
+  <script>
+    const count = document.querySelector('[data-editable="intro-count"]');
+    if (count) count.textContent = '表示回数: 1';
+  </script>
+</body>
+</html>
